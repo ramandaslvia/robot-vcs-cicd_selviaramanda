@@ -8,6 +8,8 @@ class PID:
         self.prev_error = 0.0
 
     def update(self, setpoint, measurement, dt):
+        if dt <= 0:
+            raise ValueError("dt harus > 0")
         error = setpoint - measurement
         self.integral += error * dt
         derivative = (error - self.prev_error) / dt
