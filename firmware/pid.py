@@ -1,4 +1,4 @@
-"""Pengendali PID sederhana untuk kecepatan motor."""
+"""Pengendali PID sederhana untuk kecepatan motor (tanpa anti-windup)."""
 
 
 class PID:
